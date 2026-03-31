@@ -1,0 +1,10 @@
+.exercise7-avatar {
+  border-radius: 50%;
+}
+
+.exercise7-user-info h3 {
+  color: white;
+}
+.exercise7-user-info p {
+  color: hsl(0, 0%, 75%);
+}
